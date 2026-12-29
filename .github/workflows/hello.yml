@@ -1,23 +1,23 @@
-
 name: My First Workflow
 
 on:
   push:
     branches:
       - main
-
   workflow_dispatch:
 
 jobs:
   hello:
     runs-on: ubuntu-latest
-
     steps:
       - name: Print message
-        run: echo "Hello! My GitHub Actions is working."
+        run: echo "Hello GitHub Actions!"
 
       - name: Show branch
         run: echo "Branch: ${{ github.ref_name }}"
 
       - name: Show actor
         run: echo "Actor: ${{ github.actor }}"
+
+      - name: Show status
+        run: echo "Status: ${{ job.status }}"
