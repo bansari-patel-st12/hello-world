@@ -14,7 +14,7 @@ jobs:
         run: echo "Hello GitHub Actions!"
 
       - name: Show branch
-        run: echo "Branch: ${{ github.ref_name }}"
+        run: echo "Branch: ${{ github.ref_bansari }}"
 
       - name: Show actor
         run: echo "Actor: ${{ github.actor }}"
